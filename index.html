@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Использование личных данных ботом Discord</title>
+    <style>
+        /* Устанавливаем принудительную темную тему для всего документа */
+        body {
+            background-color: #121212; /* темный фон */
+            color: #ffffff; /* белый текст по умолчанию */
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Заголовок по центру */
+        h1 {
+            margin: 0 0 20px 0;
+            font-size: 2.5em;
+        }
+
+        /* Текст снизу с градиентом */
+        .gradient-text {
+            font-size: 0.7em;
+            background: linear-gradient(90deg, violet, orange);
+            -webkit-background-clip: text; /* для поддержки в Chrome, Safari */
+            -webkit-text-fill-color: transparent; /* для прозрачности текста */
+            background-clip: text; /* стандарт */
+            text-fill-color: transparent; /* стандарт, пока в большинстве браузеров поддерживается через префиксы */
+        }
+    </style>
+</head>
+<body>
+    <h1>Использование личных данных<h1>
+    <div class="gradient-text">Бот будет собирать данные о сообщениях и участниках на сервере.</div>
+</body>
+</html>
